@@ -5,7 +5,7 @@
   "type": "module",
   "main": "electron/main.cjs",
   "engines": {
-    "node": ">=24.0.0 < 25.0.0"
+    "node": ">=26.0.0 < 27.0.0"
   },
   "scripts": {
     "preinstall": "npm config set ignore-scripts true",
@@ -101,5 +101,10 @@
     "win": {
       "target": "portable"
     }
+  },
+  "allowScripts": {
+    "msw@2.12.4": true,
+    "electron@39.8.10": true,
+    "electron-winstaller@5.4.0": true
   }
 }
